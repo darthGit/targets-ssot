@@ -1,11 +1,9 @@
 version: '3.8'
 
 services:
-  pocketbase:
-    build: 
-      context: .
-      dockerfile: Dockerfile
-    container_name: pocketbase
+  targets-ssot:
+    image: ghcr.io/darthgit/targets-ssot:latest
+    container_name: targets-ssot
     restart: unless-stopped
     ports:
       - "8080:8080"
