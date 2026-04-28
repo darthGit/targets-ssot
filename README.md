@@ -2,7 +2,7 @@
 
 **Targets-SSoT** (Single Source of Truth) is a lightweight control plane for managing Prometheus targets. It provides a user-friendly Web UI for endpoint administration and automatically synchronizes them with Prometheus configuration via File Service Discovery.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: BSD-3](https://img.shields.io/badge/License-BSD--3--Clause-blue.svg)](LICENSE)
 [![Docker](https://img.shields.io/badge/Docker-Ready-blue.svg)](docker-compose.yml)
 [![Prometheus](https://img.shields.io/badge/Prometheus-SD-orange.svg)](https://prometheus.io/)
 
