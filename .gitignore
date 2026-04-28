@@ -1,0 +1,9 @@
+/data
+/targets
+pb_migrations/.pb_recorder
+
+# Logs & OS files
+*.log
+.DS_Store
+.env
+.ssh/
