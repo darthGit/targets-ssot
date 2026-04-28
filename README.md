@@ -66,4 +66,4 @@ Navigate to `http://localhost:8080/_/`, create an admin account, and add a recor
 
 Targets-SSoT is licensed under the **BSD-3-Clause** license.
 
-See [LICENSE.md](https://github.com/<>/blob/main/LICENSE.md) for full license text.
+See [LICENSE.md](https://github.com/darthGit/targets-ssot/blob/main/LICENSE.md) for full license text.
